@@ -1,0 +1,19 @@
+server:
+  http:
+    addr: 0.0.0.0:8002
+    timeout: 1s
+  grpc:
+    addr: 0.0.0.0:9002
+    timeout: 1s
+data:
+  database:
+    driver: mysql
+    source: ""
+    debug: false
+  review:
+    target: discovery:///review.service
+    plaintext: true
+registry:
+  consul:
+    address: 127.0.0.1:8500
+    scheme: http
